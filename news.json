@@ -1,5 +1,5 @@
 {
- "updated": "2026/11/30 17:17",
+ "updated": "2026/12/01 07:32",
  "news": [
   {
    "title": "【重要】無料シャトルバス ライカムルート運行無しのお知らせ",
@@ -55,6 +55,15 @@
     "INFO"
    ],
    "image": "https://goldenkings.bl.kuroco-img.app/v=1795753397/files/user/261127_B.leagueDraft2027.jpg"
+  },
+  {
+   "title": "2026-27キングスオフィシャルブック感想投稿キャンペーン 大浦選手、川真田選手作のレジンアートを2名さまにプレゼント！",
+   "url": "https://goldenkings.jp/news/detail/id=26594",
+   "date": "2026-11-27",
+   "tags": [
+    "INFO"
+   ],
+   "image": "https://goldenkings.bl.kuroco-img.app/v=1795742411/files/user/261127_Reginart.jpg"
   },
   {
    "title": "【12/19(土)・20(日)神戸戦見どころ】 リーグ屈指のリバウンド力を誇る神戸に挑む",
@@ -160,18 +169,16 @@
     "GAME"
    ],
    "image": "https://goldenkings.bl.kuroco-img.app/v=1795003864/files/user/261118_finalscore%2CWbOS.png"
-  },
-  {
-   "title": "#17 デイビッド・ヌワバ選手 負傷のご報告",
-   "url": "https://goldenkings.jp/news/detail/id=26529",
-   "date": "2026-11-18",
-   "tags": [
-    "INFO"
-   ],
-   "image": "https://goldenkings.bl.kuroco-img.app/v=1794990747/files/user/261118_%2317.jpg"
   }
  ],
  "videos": [
+  {
+   "id": "nZlTvsGEyQ8",
+   "title": "【新メンバー加入!?】利き焼肉クイズで大盛り上がり！キングスグルメ部【いちゃりばキングス】",
+   "published": "2026-11-30T08:50:41+00:00",
+   "thumb": "https://i3.ytimg.com/vi/nZlTvsGEyQ8/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=nZlTvsGEyQ8"
+  },
   {
    "id": "V5SAWPIrYWE",
    "title": "【キングスドキュメンタリー】Ep.1 | THE BEGINNING~新体制で挑む、新時代の幕開け~【2026-27 SEASON】",
@@ -248,13 +255,6 @@
    "published": "2026-11-01T11:36:56+00:00",
    "thumb": "https://i1.ytimg.com/vi/DxTFL0s_lVA/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=DxTFL0s_lVA"
-  },
-  {
-   "id": "qHJFx8yonJs",
-   "title": "【譲らぬ攻防！】追いかける展開を粘り強く戦い、勝利を手繰り寄せることができるか...!?【vs三遠ネオフェニックス】",
-   "published": "2026-10-31T11:39:30+00:00",
-   "thumb": "https://i2.ytimg.com/vi/qHJFx8yonJs/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=qHJFx8yonJs"
   }
  ],
  "x": "https://x.com/RyukyuKings",
