@@ -1,6 +1,6 @@
 {
  "division": "西地区",
- "updated": "2026/12/07 02:06",
+ "updated": "2026/12/08 06:51",
  "source": "https://www.bleague.jp/standings/?tab=1",
  "rows": [
   {
@@ -19,12 +19,12 @@
    "rank": 2,
    "team": "広島ドラゴンフライズ",
    "short": "広島",
-   "w": 15,
+   "w": 16,
    "l": 4,
-   "pct": ".789",
+   "pct": ".800",
    "gb": "0",
-   "last5": "2-3",
-   "streak": "L1",
+   "last5": "3-2",
+   "streak": "W1",
    "kings": false
   },
   {
@@ -55,12 +55,12 @@
    "rank": 5,
    "team": "京都ハンナリーズ",
    "short": "京都",
-   "w": 11,
+   "w": 12,
    "l": 7,
-   "pct": ".611",
-   "gb": "3.5",
-   "last5": "3-2",
-   "streak": "W3",
+   "pct": ".632",
+   "gb": "3",
+   "last5": "4-1",
+   "streak": "W4",
    "kings": false
   },
   {
@@ -116,11 +116,11 @@
    "team": "信州ブレイブウォリアーズ",
    "short": "信州",
    "w": 7,
-   "l": 13,
-   "pct": ".350",
-   "gb": "8.5",
+   "l": 14,
+   "pct": ".333",
+   "gb": "9",
    "last5": "1-4",
-   "streak": "L2",
+   "streak": "L3",
    "kings": false
   },
   {
@@ -128,11 +128,11 @@
    "team": "神戸ストークス",
    "short": "神戸",
    "w": 5,
-   "l": 14,
-   "pct": ".263",
-   "gb": "10",
+   "l": 15,
+   "pct": ".250",
+   "gb": "10.5",
    "last5": "1-4",
-   "streak": "W1",
+   "streak": "L1",
    "kings": false
   },
   {
