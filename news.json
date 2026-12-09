@@ -1,6 +1,24 @@
 {
- "updated": "2026/12/08 16:41",
+ "updated": "2026/12/10 05:54",
  "news": [
+  {
+   "title": "【コメント】試合後コメント[12/9(水)vsアブラ・ウィーバーズ]",
+   "url": "https://goldenkings.jp/news/detail/id=26652",
+   "date": "2026-12-09",
+   "tags": [
+    "GAME"
+   ],
+   "image": "https://goldenkings.bl.kuroco-img.app/v=1796824887/files/user/261209_Jones.jpg"
+  },
+  {
+   "title": "【結果】ゲームレポート [12/9(水) vsアブラ・ウィーバーズ］",
+   "url": "https://goldenkings.jp/news/detail/id=26651",
+   "date": "2026-12-09",
+   "tags": [
+    "GAME"
+   ],
+   "image": "https://goldenkings.bl.kuroco-img.app/v=1796820477/files/user/WEB_Home.jpg"
+  },
   {
    "title": "#77 佐取龍之介選手 伊江島訪問実施のご報告",
    "url": "https://goldenkings.jp/news/detail/id=26645",
@@ -103,6 +121,13 @@
  ],
  "videos": [
   {
+   "id": "YVoSXxytz3U",
+   "title": "【熱戦のEASLホームゲーム】ディフェンスから流れを生み、終盤に突き放す！【vs アブラ・ウィーバーズ】",
+   "published": "2026-12-09T14:14:40+00:00",
+   "thumb": "https://i2.ytimg.com/vi/YVoSXxytz3U/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=YVoSXxytz3U"
+  },
+  {
    "id": "YJaS6niXyaE",
    "title": "2027年「キングス福袋」 12/5(土)より販売開始！",
    "published": "2026-12-04T11:00:30+00:00",
@@ -178,13 +203,6 @@
    "published": "2026-11-07T10:21:56+00:00",
    "thumb": "https://i4.ytimg.com/vi/w3kg62m6cmU/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=w3kg62m6cmU"
-  },
-  {
-   "id": "JtEnyJIUgn4",
-   "title": "【EASLホーム初戦】苦しい展開の中でも最後まで粘り強く戦い抜く！【vs香港イースタン】",
-   "published": "2026-11-04T13:10:28+00:00",
-   "thumb": "https://i3.ytimg.com/vi/JtEnyJIUgn4/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=JtEnyJIUgn4"
   }
  ],
  "x": "https://x.com/RyukyuKings",
