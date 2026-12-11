@@ -1,6 +1,34 @@
 {
- "updated": "2026/12/11 12:24",
+ "updated": "2026/12/12 05:51",
  "news": [
+  {
+   "title": "【コメント】島根戦 試合後コメント[12/11(金)]",
+   "url": "https://goldenkings.jp/news/detail/id=26635",
+   "date": "2026-12-11",
+   "tags": [
+    "GAME"
+   ],
+   "image": "https://goldenkings.bl.kuroco-img.app/v=1796997739/files/user/261211_17_Comment.jpg"
+  },
+  {
+   "title": "【結果】互いに譲らぬ攻防を制しアウェーで勝利！[12/11(金)vs島根スサノオマジック]",
+   "url": "https://goldenkings.jp/news/detail/id=26634",
+   "date": "2026-12-11",
+   "tags": [
+    "GAME"
+   ],
+   "image": "https://goldenkings.bl.kuroco-img.app/v=1796995423/files/user/261211_finalscore_WbOS.png"
+  },
+  {
+   "title": "#11 キーファー・ラベナ選手 負傷のご報告",
+   "url": "https://goldenkings.jp/news/detail/id=26656",
+   "date": "2026-12-11",
+   "tags": [
+    "INFO",
+    "TEAM"
+   ],
+   "image": "https://goldenkings.bl.kuroco-img.app/v=1796979514/files/user/261211_Ravena.jpg"
+  },
   {
    "title": "ユースチームスタッフに関するB.LEAGUEの制裁決定及び再発防止策について",
    "url": "https://goldenkings.jp/news/detail/id=26654",
@@ -139,6 +167,13 @@
  ],
  "videos": [
   {
+   "id": "AX6-i1Q215U",
+   "title": "【今季最多106得点】互いに譲らぬ点の取り合いを制し、アウェーで島根に勝利！【vs島根スサノオマジック】",
+   "published": "2026-12-11T13:55:31+00:00",
+   "thumb": "https://i2.ytimg.com/vi/AX6-i1Q215U/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=AX6-i1Q215U"
+  },
+  {
    "id": "YVoSXxytz3U",
    "title": "【熱戦のEASLホームゲーム】ディフェンスから流れを生み、終盤に突き放す！【vs アブラ・ウィーバーズ】",
    "published": "2026-12-09T14:14:40+00:00",
@@ -214,13 +249,6 @@
    "published": "2026-11-08T09:00:04+00:00",
    "thumb": "https://i1.ytimg.com/vi/tge5AukGNNI/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=tge5AukGNNI"
-  },
-  {
-   "id": "w3kg62m6cmU",
-   "title": "【一進一退の50分間】ダブルオーバータイムにもつれた一戦の行方は…【vs宇都宮ブレックス】",
-   "published": "2026-11-07T10:21:56+00:00",
-   "thumb": "https://i4.ytimg.com/vi/w3kg62m6cmU/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=w3kg62m6cmU"
   }
  ],
  "x": "https://x.com/RyukyuKings",

@@ -1,8 +1,8 @@
 {
   "team": "琉球ゴールデンキングス",
-  "updated": "2026/12/11 12:24",
+  "updated": "2026/12/12 05:50",
   "source": "https://www.bleague.jp/roster/?tab=1&club=701",
-  "details_date": "2026-12-11",
+  "details_date": "2026-12-12",
   "players": [
     {
       "id": "51000252",
@@ -23,16 +23,16 @@
       ],
       "birthday": "1999-05-18",
       "career": {
-        "games": 156,
-        "pts": 556,
-        "reb": 102,
-        "ast": 187
+        "games": 157,
+        "pts": 559,
+        "reb": 103,
+        "ast": 190
       },
       "season": {
-        "games": 2,
-        "pts": 5,
-        "reb": 4,
-        "ast": 3
+        "games": 3,
+        "pts": 8,
+        "reb": 5,
+        "ast": 6
       }
     },
     {
@@ -50,16 +50,16 @@
       ],
       "birthday": "1997-12-23",
       "career": {
-        "games": 348,
-        "pts": 2602,
-        "reb": 600,
-        "ast": 1327
+        "games": 349,
+        "pts": 2631,
+        "reb": 603,
+        "ast": 1334
       },
       "season": {
-        "games": 18,
-        "pts": 224,
-        "reb": 29,
-        "ast": 89
+        "games": 19,
+        "pts": 253,
+        "reb": 32,
+        "ast": 96
       }
     },
     {
@@ -72,16 +72,16 @@
       "sns": [],
       "birthday": "1999-10-24",
       "career": {
-        "games": 290,
-        "pts": 2010,
-        "reb": 681,
-        "ast": 344
+        "games": 291,
+        "pts": 2022,
+        "reb": 684,
+        "ast": 347
       },
       "season": {
-        "games": 17,
-        "pts": 124,
-        "reb": 35,
-        "ast": 19
+        "games": 18,
+        "pts": 136,
+        "reb": 38,
+        "ast": 22
       }
     },
     {
@@ -126,16 +126,16 @@
       ],
       "birthday": "1997-05-15",
       "career": {
-        "games": 357,
+        "games": 358,
         "pts": 2047,
         "reb": 534,
-        "ast": 483
+        "ast": 484
       },
       "season": {
-        "games": 12,
+        "games": 13,
         "pts": 58,
         "reb": 18,
-        "ast": 23
+        "ast": 24
       }
     },
     {
@@ -157,16 +157,16 @@
       ],
       "birthday": "1993-01-14",
       "career": {
-        "games": 127,
-        "pts": 2379,
-        "reb": 935,
-        "ast": 416
+        "games": 128,
+        "pts": 2401,
+        "reb": 937,
+        "ast": 417
       },
       "season": {
-        "games": 14,
-        "pts": 241,
-        "reb": 99,
-        "ast": 58
+        "games": 15,
+        "pts": 263,
+        "reb": 101,
+        "ast": 59
       }
     },
     {
@@ -188,16 +188,16 @@
       ],
       "birthday": "2002-03-11",
       "career": {
-        "games": 135,
+        "games": 136,
         "pts": 762,
-        "reb": 384,
-        "ast": 258
+        "reb": 385,
+        "ast": 261
       },
       "season": {
-        "games": 18,
+        "games": 19,
         "pts": 95,
-        "reb": 50,
-        "ast": 36
+        "reb": 51,
+        "ast": 39
       }
     },
     {
@@ -210,16 +210,16 @@
       "sns": [],
       "birthday": "1989-08-25",
       "career": {
-        "games": 365,
-        "pts": 4980,
-        "reb": 2573,
-        "ast": 610
+        "games": 366,
+        "pts": 4989,
+        "reb": 2579,
+        "ast": 613
       },
       "season": {
-        "games": 18,
-        "pts": 174,
-        "reb": 98,
-        "ast": 23
+        "games": 19,
+        "pts": 183,
+        "reb": 104,
+        "ast": 26
       }
     },
     {
@@ -295,16 +295,16 @@
       ],
       "birthday": "1994-11-06",
       "career": {
-        "games": 515,
-        "pts": 2376,
-        "reb": 730,
-        "ast": 747
+        "games": 516,
+        "pts": 2381,
+        "reb": 731,
+        "ast": 751
       },
       "season": {
-        "games": 18,
-        "pts": 52,
-        "reb": 20,
-        "ast": 15
+        "games": 19,
+        "pts": 57,
+        "reb": 21,
+        "ast": 19
       }
     },
     {
@@ -322,16 +322,16 @@
       ],
       "birthday": "1991-04-12",
       "career": {
-        "games": 393,
-        "pts": 5809,
-        "reb": 4405,
-        "ast": 583
+        "games": 394,
+        "pts": 5835,
+        "reb": 4414,
+        "ast": 585
       },
       "season": {
-        "games": 18,
-        "pts": 285,
-        "reb": 206,
-        "ast": 44
+        "games": 19,
+        "pts": 311,
+        "reb": 215,
+        "ast": 46
       }
     },
     {
@@ -380,15 +380,15 @@
       ],
       "birthday": "1998-06-16",
       "career": {
-        "games": 259,
+        "games": 260,
         "pts": 737,
-        "reb": 458,
+        "reb": 460,
         "ast": 53
       },
       "season": {
-        "games": 12,
+        "games": 13,
         "pts": 39,
-        "reb": 31,
+        "reb": 33,
         "ast": 5
       }
     }
