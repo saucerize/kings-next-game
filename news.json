@@ -1,6 +1,24 @@
 {
- "updated": "2026/12/12 05:51",
+ "updated": "2026/12/14 02:37",
  "news": [
+  {
+   "title": "【コメント】島根戦 試合後コメント[12/13(日)]",
+   "url": "https://goldenkings.jp/news/detail/id=26641",
+   "date": "2026-12-13",
+   "tags": [
+    "GAME"
+   ],
+   "image": "https://goldenkings.bl.kuroco-img.app/v=1797148765/files/user/261213_45_Comment.jpg"
+  },
+  {
+   "title": "【結果】最後まで食らいつくも悔しい敗戦[12/13(日)vs島根スサノオマジック]",
+   "url": "https://goldenkings.jp/news/detail/id=26640",
+   "date": "2026-12-13",
+   "tags": [
+    "GAME"
+   ],
+   "image": "https://goldenkings.bl.kuroco-img.app/v=1797145057/files/user/261213_finalscore%2CWbOS.png"
+  },
   {
    "title": "【コメント】島根戦 試合後コメント[12/11(金)]",
    "url": "https://goldenkings.jp/news/detail/id=26635",
@@ -145,27 +163,16 @@
     "CSR"
    ],
    "image": "https://goldenkings.bl.kuroco-img.app/v=1796094402/files/user/261202_Gordy_WbO1%2CWbOS%2CSNS.jpg"
-  },
-  {
-   "title": "2027年「キングス福袋」12/5(土)より販売開始！",
-   "url": "https://goldenkings.jp/news/detail/id=26612",
-   "date": "2026-12-01",
-   "tags": [
-    "GOODS"
-   ],
-   "image": "https://goldenkings.bl.kuroco-img.app/v=1796038763/files/user/261201_MD01.gif"
-  },
-  {
-   "title": "【KINGS PLAYERS STORY】葛藤の先で学んだ「自己犠牲」。チームの“真ん中”で生きる強み #8 佐土原遼選手＜上＞",
-   "url": "https://goldenkings.jp/news/detail/id=26611",
-   "date": "2026-12-01",
-   "tags": [
-    "TEAM"
-   ],
-   "image": "https://goldenkings.bl.kuroco-img.app/v=1796094492/files/user/okitive_%238(%E4%B8%8A)_%E3%82%B5%E3%83%A0%E3%83%8D.jpg"
   }
  ],
  "videos": [
+  {
+   "id": "8Ua4D3ae_fM",
+   "title": "【島根とのアウェー2戦目】終盤まで目が離せない攻防、最後に流れをつかんだのは…？【vs島根スサノオマジック】",
+   "published": "2026-12-13T07:16:08+00:00",
+   "thumb": "https://i1.ytimg.com/vi/8Ua4D3ae_fM/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=8Ua4D3ae_fM"
+  },
   {
    "id": "AX6-i1Q215U",
    "title": "【今季最多106得点】互いに譲らぬ点の取り合いを制し、アウェーで島根に勝利！【vs島根スサノオマジック】",
@@ -242,13 +249,6 @@
    "published": "2026-11-09T12:34:03+00:00",
    "thumb": "https://i3.ytimg.com/vi/FYB4ncAwVv0/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=FYB4ncAwVv0"
-  },
-  {
-   "id": "tge5AukGNNI",
-   "title": "【首里城復興2026】 #32 山内選手、#45 クーリー選手が首里城を訪問。それぞれが語る首里城と沖縄への想い",
-   "published": "2026-11-08T09:00:04+00:00",
-   "thumb": "https://i1.ytimg.com/vi/tge5AukGNNI/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=tge5AukGNNI"
   }
  ],
  "x": "https://x.com/RyukyuKings",
