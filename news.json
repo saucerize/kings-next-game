@@ -1,6 +1,24 @@
 {
- "updated": "2026/12/14 02:37",
+ "updated": "2026/12/17 06:43",
  "news": [
+  {
+   "title": "【コメント】宇都宮戦 試合後コメント[12/16(水)]",
+   "url": "https://goldenkings.jp/news/detail/id=26650",
+   "date": "2026-12-16",
+   "tags": [
+    "GAME"
+   ],
+   "image": "https://goldenkings.bl.kuroco-img.app/v=1797431937/files/user/261216_3_Comment.jpg"
+  },
+  {
+   "title": "【結果】宇都宮との大接戦を制す！[12/16(水)vs宇都宮ブレックス]",
+   "url": "https://goldenkings.jp/news/detail/id=26649",
+   "date": "2026-12-16",
+   "tags": [
+    "GAME"
+   ],
+   "image": "https://goldenkings.bl.kuroco-img.app/v=1797426415/files/user/261216_finalscore%2CWbOS.png"
+  },
   {
    "title": "【コメント】島根戦 試合後コメント[12/13(日)]",
    "url": "https://goldenkings.jp/news/detail/id=26641",
@@ -145,27 +163,16 @@
     "CSR"
    ],
    "image": "https://goldenkings.bl.kuroco-img.app/v=1796260575/files/user/261203_miyako_WbO6%2CWbOS%2CSNS.jpg"
-  },
-  {
-   "title": "#34 小野寺祥太選手 母校の生徒との 交流会実施のご報告",
-   "url": "https://goldenkings.jp/news/detail/id=26618",
-   "date": "2026-12-02",
-   "tags": [
-    "INFO"
-   ],
-   "image": "https://goldenkings.bl.kuroco-img.app/v=1796177327/files/user/261202_Pr%2CPt%2CWbOS%2CWbO4%2CSNS1.jpg"
-  },
-  {
-   "title": "ゴーディー訪問・交流会(2026年11月) 実施のご報告",
-   "url": "https://goldenkings.jp/news/detail/id=26617",
-   "date": "2026-12-02",
-   "tags": [
-    "CSR"
-   ],
-   "image": "https://goldenkings.bl.kuroco-img.app/v=1796094402/files/user/261202_Gordy_WbO1%2CWbOS%2CSNS.jpg"
   }
  ],
  "videos": [
+  {
+   "id": "cMki-mC-DyM",
+   "title": "【宇都宮との激闘】40分間、互いに譲らぬ攻防を制するのは...？【vs宇都宮ブレックス】",
+   "published": "2026-12-16T13:37:26+00:00",
+   "thumb": "https://i4.ytimg.com/vi/cMki-mC-DyM/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=cMki-mC-DyM"
+  },
   {
    "id": "8Ua4D3ae_fM",
    "title": "【島根とのアウェー2戦目】終盤まで目が離せない攻防、最後に流れをつかんだのは…？【vs島根スサノオマジック】",
@@ -242,13 +249,6 @@
    "published": "2026-11-12T13:18:38+00:00",
    "thumb": "https://i3.ytimg.com/vi/FQmkZzCjuTc/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=FQmkZzCjuTc"
-  },
-  {
-   "id": "FYB4ncAwVv0",
-   "title": "【アウェーでの一戦】茨城の激しい守備に屈せず攻め続け、勝機を見出せるか...？【vs茨城ロボッツ】",
-   "published": "2026-11-09T12:34:03+00:00",
-   "thumb": "https://i3.ytimg.com/vi/FYB4ncAwVv0/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=FYB4ncAwVv0"
   }
  ],
  "x": "https://x.com/RyukyuKings",
