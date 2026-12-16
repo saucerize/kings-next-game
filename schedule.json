@@ -1,6 +1,6 @@
 {
   "team": "琉球ゴールデンキングス",
-  "note": "B.LEAGUE 公式サイトから自動で更新しています（最終更新 2026/12/14 02:37）",
+  "note": "B.LEAGUE 公式サイトから自動で更新しています（最終更新 2026/12/16 21:22）",
   "games": [
     {
       "datetime": "2026-12-16T19:35:00+09:00",
@@ -8,7 +8,7 @@
       "venue": "沖縄サントリーアリーナ",
       "home": true,
       "url": "https://www.bleague.jp/game_detail/?ScheduleKey=506670&tab=1",
-      "ticket": "https://ticket.bleague.jp/sales/rg/20261216",
+      "ticket": "",
       "live": "https://basketball.mb.softbank.jp/lives/506670/"
     },
     {
