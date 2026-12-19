@@ -1,6 +1,24 @@
 {
- "updated": "2026/12/18 15:34",
+ "updated": "2026/12/19 23:08",
  "news": [
+  {
+   "title": "【コメント】神戸戦 試合後コメント[12/19(土)]",
+   "url": "https://goldenkings.jp/news/detail/id=26671",
+   "date": "2026-12-19",
+   "tags": [
+    "GAME"
+   ],
+   "image": "https://goldenkings.bl.kuroco-img.app/v=1797683750/files/user/261219_%2321%E3%82%B1%E3%83%92%E3%82%99%E3%83%B3%E3%83%BB%E3%82%B7%E3%82%99%E3%83%A7%E3%83%BC%E3%83%B3%E3%82%B9%E3%82%99%E9%81%B8%E6%89%8B%E3%82%B3%E3%83%A1%E3%83%B3%E3%83%88.jpg"
+  },
+  {
+   "title": "【結果】集中力高く戦い神戸との熱戦を制す！[12/19(土)vs神戸ストークス]",
+   "url": "https://goldenkings.jp/news/detail/id=26674",
+   "date": "2026-12-19",
+   "tags": [
+    "GAME"
+   ],
+   "image": "https://goldenkings.bl.kuroco-img.app/v=1797680127/files/user/261219_finalscore_WbOS.png"
+  },
   {
    "title": "12/19(土)より3月に行われる 長崎戦、広島戦、信州戦の計5試合のチケット販売開始！",
    "url": "https://goldenkings.jp/news/detail/id=26659",
@@ -146,27 +164,16 @@
     "TEAM"
    ],
    "image": "https://goldenkings.bl.kuroco-img.app/v=1796434400/files/user/261206_Playersstory.jpg"
-  },
-  {
-   "title": "新たな挑戦を、確かな力に。「発言録」で振り返る、Bプレミア元年の序盤戦。",
-   "url": "https://goldenkings.jp/news/detail/id=26623",
-   "date": "2026-12-04",
-   "tags": [
-    "TEAM"
-   ],
-   "image": "https://goldenkings.bl.kuroco-img.app/v=1796347034/files/user/261204_hurikaeri_vF.png"
-  },
-  {
-   "title": "#77 佐取龍之介選手 南部医療センター・こども医療センター訪問のご報告",
-   "url": "https://goldenkings.jp/news/detail/id=26624",
-   "date": "2026-12-04",
-   "tags": [
-    "CSR"
-   ],
-   "image": "https://goldenkings.bl.kuroco-img.app/v=1796290395/files/user/202612031833_1-500x281.jpg"
   }
  ],
  "videos": [
+  {
+   "id": "CctPz1N7zbw",
+   "title": "【熱戦】互いに譲らぬ攻防！終盤に神戸を振り切り、勝利を掴めるか【vs神戸ストークス】",
+   "published": "2026-12-19T11:57:40+00:00",
+   "thumb": "https://i4.ytimg.com/vi/CctPz1N7zbw/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=CctPz1N7zbw"
+  },
   {
    "id": "cMki-mC-DyM",
    "title": "【宇都宮との激闘】40分間、互いに譲らぬ攻防を制するのは...？【vs宇都宮ブレックス】",
@@ -243,13 +250,6 @@
    "published": "2026-11-16T14:07:19+00:00",
    "thumb": "https://i2.ytimg.com/vi/5jJIKbJ9YkQ/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=5jJIKbJ9YkQ"
-  },
-  {
-   "id": "FQmkZzCjuTc",
-   "title": "【最後の一瞬まで目が離せない！】ブザーと同時に決まった一投の行方は…【vs東京サンロッカーズ】",
-   "published": "2026-11-12T13:18:38+00:00",
-   "thumb": "https://i3.ytimg.com/vi/FQmkZzCjuTc/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=FQmkZzCjuTc"
   }
  ],
  "x": "https://x.com/RyukyuKings",
