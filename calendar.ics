@@ -187,11 +187,8 @@ UID:506696@kings-next-game
 DTSTAMP:20261220T090500Z
 DTSTART:20261220T090500Z
 DTEND:20261220T110500Z
-SUMMARY:🏀 キングス vs 神戸ストークス（HOME）
-LOCATION:沖縄サントリーアリーナ
-URL:https://www.bleague.jp/game_detail/?ScheduleKey=506696&tab=1
-DESCRIPTION:チケット: https://ticket.bleague.jp/sales/rg/20261220\nラ
- イブ配信: https://basketball.mb.softbank.jp/lives/506696/
+SUMMARY:🏀 キングス 79-70 神戸ストークス（勝）
+URL:https://www.bleague.jp/game_detail/?ScheduleKey=506696&tab=4
 END:VEVENT
 BEGIN:VEVENT
 UID:506708@kings-next-game
@@ -236,5 +233,16 @@ LOCATION:沖縄サントリーアリーナ
 URL:https://www.bleague.jp/game_detail/?ScheduleKey=506742&tab=1
 DESCRIPTION:チケット: https://ticket.bleague.jp/sales/rg/20270102\nラ
  イブ配信: https://basketball.mb.softbank.jp/lives/506742/
+END:VEVENT
+BEGIN:VEVENT
+UID:506755@kings-next-game
+DTSTAMP:20270103T050500Z
+DTSTART:20270103T050500Z
+DTEND:20270103T070500Z
+SUMMARY:🏀 キングス vs 千葉ジェッツ（HOME）
+LOCATION:沖縄サントリーアリーナ
+URL:https://www.bleague.jp/game_detail/?ScheduleKey=506755&tab=1
+DESCRIPTION:チケット: https://ticket.bleague.jp/sales/rg/20270103\nラ
+ イブ配信: https://basketball.mb.softbank.jp/lives/506755/
 END:VEVENT
 END:VCALENDAR

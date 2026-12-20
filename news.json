@@ -1,6 +1,15 @@
 {
- "updated": "2026/12/19 23:08",
+ "updated": "2026/12/20 21:32",
  "news": [
+  {
+   "title": "【結果】攻守で強度高く挑みホーム連勝！[12/20(日)vs神戸ストークス]",
+   "url": "https://goldenkings.jp/news/detail/id=26670",
+   "date": "2026-12-20",
+   "tags": [
+    "GAME"
+   ],
+   "image": "https://goldenkings.bl.kuroco-img.app/v=1797767614/files/user/261220_WbOS.png"
+  },
   {
    "title": "【コメント】神戸戦 試合後コメント[12/19(土)]",
    "url": "https://goldenkings.jp/news/detail/id=26671",
@@ -155,18 +164,16 @@
     "INFO"
    ],
    "image": "https://goldenkings.bl.kuroco-img.app/v=1796603561/files/user/261207_KD_WbO6%2CWbOS%2CSNS.jpg"
-  },
-  {
-   "title": "【KINGS PLAYERS STORY】変わりゆくキングスで貫く「自分たちらしさ」。全タイトル獲得への覚悟 #8 佐土原選手＜下＞",
-   "url": "https://goldenkings.jp/news/detail/id=26626",
-   "date": "2026-12-06",
-   "tags": [
-    "TEAM"
-   ],
-   "image": "https://goldenkings.bl.kuroco-img.app/v=1796434400/files/user/261206_Playersstory.jpg"
   }
  ],
  "videos": [
+  {
+   "id": "XNHllWL_MvE",
+   "title": "【ホームでの譲れない戦い！】チーム一丸となって立ち向かい、ホームで連勝を決められるか【vs神戸ストークス】",
+   "published": "2026-12-20T12:06:59+00:00",
+   "thumb": "https://i1.ytimg.com/vi/XNHllWL_MvE/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=XNHllWL_MvE"
+  },
   {
    "id": "CctPz1N7zbw",
    "title": "【熱戦】互いに譲らぬ攻防！終盤に神戸を振り切り、勝利を掴めるか【vs神戸ストークス】",
@@ -243,13 +250,6 @@
    "published": "2026-11-18T13:08:22+00:00",
    "thumb": "https://i3.ytimg.com/vi/666_imy5Gmg/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=666_imy5Gmg"
-  },
-  {
-   "id": "5jJIKbJ9YkQ",
-   "title": "【白熱の一戦】激しい3Pシュートの応酬！一進一退の攻防を制し、ホームで勝利を掴めるか【vs富山グラウジーズ】",
-   "published": "2026-11-16T14:07:19+00:00",
-   "thumb": "https://i2.ytimg.com/vi/5jJIKbJ9YkQ/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=5jJIKbJ9YkQ"
   }
  ],
  "x": "https://x.com/RyukyuKings",
