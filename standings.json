@@ -1,6 +1,6 @@
 {
  "division": "西地区",
- "updated": "2026/12/21 02:45",
+ "updated": "2026/12/24 06:56",
  "source": "https://www.bleague.jp/standings/?tab=1",
  "rows": [
   {
@@ -22,7 +22,7 @@
    "w": 21,
    "l": 4,
    "pct": ".840",
-   "gb": "0",
+   "gb": "-0.5",
    "last5": "5-0",
    "streak": "W6",
    "kings": false
