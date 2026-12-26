@@ -191,6 +191,14 @@ SUMMARY:🏀 キングス 79-70 神戸ストークス（勝）
 URL:https://www.bleague.jp/game_detail/?ScheduleKey=506696&tab=4
 END:VEVENT
 BEGIN:VEVENT
+UID:506708@kings-next-game
+DTSTAMP:20261226T070500Z
+DTSTART:20261226T070500Z
+DTEND:20261226T090500Z
+SUMMARY:🏀 キングス 70-74 京都ハンナリーズ（負）
+URL:https://www.bleague.jp/game_detail/?ScheduleKey=506708&tab=4
+END:VEVENT
+BEGIN:VEVENT
 UID:506721@kings-next-game
 DTSTAMP:20261227T060500Z
 DTSTART:20261227T060500Z
