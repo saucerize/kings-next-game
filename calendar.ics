@@ -203,11 +203,8 @@ UID:506721@kings-next-game
 DTSTAMP:20261227T060500Z
 DTSTART:20261227T060500Z
 DTEND:20261227T080500Z
-SUMMARY:🏀 キングス vs 京都ハンナリーズ（AWAY）
-LOCATION:島津アリーナ京都
-URL:https://www.bleague.jp/game_detail/?ScheduleKey=506721&tab=1
-DESCRIPTION:ライブ配信: https://basketball.mb.softbank.jp/lives/50672
- 1/
+SUMMARY:🏀 キングス 73-70 京都ハンナリーズ（勝）
+URL:https://www.bleague.jp/game_detail/?ScheduleKey=506721&tab=4
 END:VEVENT
 BEGIN:VEVENT
 UID:506729@kings-next-game
@@ -252,5 +249,16 @@ LOCATION:アダストリアみとアリーナ
 URL:https://www.bleague.jp/game_detail/?ScheduleKey=506756&tab=1
 DESCRIPTION:チケット: https://ticket.bleague.jp/sales/ir/20270122\nラ
  イブ配信: https://basketball.mb.softbank.jp/lives/506756/
+END:VEVENT
+BEGIN:VEVENT
+UID:506772@kings-next-game
+DTSTAMP:20270125T100500Z
+DTSTART:20270125T100500Z
+DTEND:20270125T120500Z
+SUMMARY:🏀 キングス vs レバンガ北海道（AWAY）
+LOCATION:北海きたえーる
+URL:https://www.bleague.jp/game_detail/?ScheduleKey=506772&tab=1
+DESCRIPTION:チケット: https://ticket.bleague.jp/sales/lh/20270125\nラ
+ イブ配信: https://basketball.mb.softbank.jp/lives/506772/
 END:VEVENT
 END:VCALENDAR

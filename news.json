@@ -1,6 +1,24 @@
 {
- "updated": "2026/12/27 01:23",
+ "updated": "2026/12/27 23:33",
  "news": [
+  {
+   "title": "【コメント】京都戦 試合後コメント[12/27(日)]",
+   "url": "https://goldenkings.jp/news/detail/id=26707",
+   "date": "2026-12-27",
+   "tags": [
+    "GAME"
+   ],
+   "image": "https://goldenkings.bl.kuroco-img.app/v=1798366831/files/user/261227_%233%E5%A4%A7%E6%B5%A6%E9%81%B8%E6%89%8B%E3%82%B3%E3%83%A1%E3%83%B3%E3%83%88.jpg"
+  },
+  {
+   "title": "【結果】最大18点差を跳ね返し、アウェー京都で逆転勝利！[12/27(日)vs京都ハンナリーズ]",
+   "url": "https://goldenkings.jp/news/detail/id=26706",
+   "date": "2026-12-27",
+   "tags": [
+    "GAME"
+   ],
+   "image": "https://goldenkings.bl.kuroco-img.app/v=1798361355/files/user/1227_WEB_Away.png"
+  },
   {
    "title": "【コメント】京都戦 試合後コメント[12/26(土)]",
    "url": "https://goldenkings.jp/news/detail/id=26696",
@@ -149,27 +167,16 @@
     "GAME"
    ],
    "image": "https://goldenkings.bl.kuroco-img.app/v=1797505230/files/user/261218_ticket_NEW.jpg"
-  },
-  {
-   "title": "【コメント】宇都宮戦 試合後コメント[12/16(水)]",
-   "url": "https://goldenkings.jp/news/detail/id=26650",
-   "date": "2026-12-16",
-   "tags": [
-    "GAME"
-   ],
-   "image": "https://goldenkings.bl.kuroco-img.app/v=1797431937/files/user/261216_3_Comment.jpg"
-  },
-  {
-   "title": "【結果】宇都宮との大接戦を制す！[12/16(水)vs宇都宮ブレックス]",
-   "url": "https://goldenkings.jp/news/detail/id=26649",
-   "date": "2026-12-16",
-   "tags": [
-    "GAME"
-   ],
-   "image": "https://goldenkings.bl.kuroco-img.app/v=1797426415/files/user/261216_finalscore%2CWbOS.png"
   }
  ],
  "videos": [
+  {
+   "id": "PmCdo2wICVc",
+   "title": "【京都とのアウェー2戦目】最大18点差から猛追！終盤までもつれた攻防の行方は…？【vs京都ハンナリーズ】",
+   "published": "2026-12-27T09:05:52+00:00",
+   "thumb": "https://i1.ytimg.com/vi/PmCdo2wICVc/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=PmCdo2wICVc"
+  },
   {
    "id": "E3oLqO8SY5Y",
    "title": "【アウェー京都での一戦】序盤から互いに譲らぬ展開の中、チーム一丸となり勝利をつかみ取れるか...！【vs京都ハンナリーズ】",
@@ -246,13 +253,6 @@
    "published": "2026-11-28T10:58:06+00:00",
    "thumb": "https://i3.ytimg.com/vi/V5SAWPIrYWE/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=V5SAWPIrYWE"
-  },
-  {
-   "id": "0MNOy-eNNfU",
-   "title": "【首里城復興2026】首里城への想いを込めた2試合【11/12 東京SR戦・11/16 富山戦】",
-   "published": "2026-11-23T10:00:25+00:00",
-   "thumb": "https://i1.ytimg.com/vi/0MNOy-eNNfU/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=0MNOy-eNNfU"
   }
  ],
  "x": "https://x.com/RyukyuKings",
