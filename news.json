@@ -1,5 +1,5 @@
 {
- "updated": "2026/12/28 15:26",
+ "updated": "2026/12/29 02:47",
  "news": [
   {
    "title": "#21 ケビン・ジョーンズ選手 退団のご報告",
@@ -63,6 +63,16 @@
     "GAME"
    ],
    "image": "https://goldenkings.bl.kuroco-img.app/v=1798277899/files/user/261226_finalscore_WbOS.png"
+  },
+  {
+   "title": "2月13日(土)大阪戦で「GORDY DAY」開催決定！",
+   "url": "https://goldenkings.jp/news/detail/id=26692",
+   "date": "2026-12-25",
+   "tags": [
+    "GAME",
+    "INFO"
+   ],
+   "image": "https://goldenkings.bl.kuroco-img.app/v=1798181180/files/user/261225_GORDYDAY-KV_2.jpg"
   },
   {
    "title": "ゴーディーによるあいさつ運動(2026年12月) 実施のご報告",
@@ -149,15 +159,6 @@
    "image": "https://goldenkings.bl.kuroco-img.app/v=1797771565/files/user/261220_99_Comment.jpg"
   },
   {
-   "title": "【結果】攻守で強度高く挑みホーム連勝！[12/20(日)vs神戸ストークス]",
-   "url": "https://goldenkings.jp/news/detail/id=26670",
-   "date": "2026-12-20",
-   "tags": [
-    "GAME"
-   ],
-   "image": "https://goldenkings.bl.kuroco-img.app/v=1797767614/files/user/261220_WbOS.png"
-  },
-  {
    "title": "12/19(土)より3月に行われる 長崎戦、広島戦、信州戦の計5試合のチケット販売開始！",
    "url": "https://goldenkings.jp/news/detail/id=26659",
    "date": "2026-12-18",
@@ -169,6 +170,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "9rieZTGy2fE",
+   "title": "【毎年恒例！】個性豊かなキングス2027年の抱負をお届け！【いちゃりばキングス】",
+   "published": "2026-12-28T08:59:10+00:00",
+   "thumb": "https://i2.ytimg.com/vi/9rieZTGy2fE/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=9rieZTGy2fE"
+  },
   {
    "id": "PmCdo2wICVc",
    "title": "【京都とのアウェー2戦目】最大18点差から猛追！終盤までもつれた攻防の行方は…？【vs京都ハンナリーズ】",
@@ -245,13 +253,6 @@
    "published": "2026-11-30T08:50:41+00:00",
    "thumb": "https://i3.ytimg.com/vi/nZlTvsGEyQ8/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=nZlTvsGEyQ8"
-  },
-  {
-   "id": "V5SAWPIrYWE",
-   "title": "【キングスドキュメンタリー】Ep.1 | THE BEGINNING~新体制で挑む、新時代の幕開け~【2026-27 SEASON】",
-   "published": "2026-11-28T10:58:06+00:00",
-   "thumb": "https://i3.ytimg.com/vi/V5SAWPIrYWE/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=V5SAWPIrYWE"
   }
  ],
  "x": "https://x.com/RyukyuKings",
