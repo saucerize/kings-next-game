@@ -1,6 +1,6 @@
 {
   "team": "琉球ゴールデンキングス",
-  "updated": "2026/12/30 02:58",
+  "updated": "2026/12/30 08:35",
   "source": "https://www.bleague.jp/roster/?tab=1&club=701",
   "details_date": "2026-12-30",
   "players": [
@@ -61,6 +61,18 @@
         "reb": 50,
         "ast": 120
       }
+    },
+    {
+      "id": "51000737",
+      "name": "コービー・マキューエン",
+      "number": 7,
+      "position": "SG/SF",
+      "photo": "https://bleague.bl.kuroco-img.app/v=/files/user/roster/701/2026-27/51000737_03.png",
+      "url": "https://www.bleague.jp/roster_detail/?PlayerID=51000737",
+      "sns": [],
+      "birthday": "1997-07-29",
+      "career": null,
+      "season": null
     },
     {
       "id": "5100000014",
@@ -198,28 +210,6 @@
         "pts": 124,
         "reb": 60,
         "ast": 54
-      }
-    },
-    {
-      "id": "20017",
-      "name": "ケビン・ジョーンズ",
-      "number": 21,
-      "position": "PF",
-      "photo": "https://bleague.bl.kuroco-img.app/v=1791666204/files/user/roster/701/2026-27/20017_03.png",
-      "url": "https://www.bleague.jp/roster_detail/?PlayerID=20017",
-      "sns": [],
-      "birthday": "1989-08-25",
-      "career": {
-        "games": 372,
-        "pts": 5025,
-        "reb": 2607,
-        "ast": 618
-      },
-      "season": {
-        "games": 25,
-        "pts": 219,
-        "reb": 132,
-        "ast": 31
       }
     },
     {
