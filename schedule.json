@@ -1,16 +1,7 @@
 {
   "team": "琉球ゴールデンキングス",
-  "note": "B.LEAGUE 公式サイトから自動で更新しています（最終更新 2026/12/30 15:21）",
+  "note": "B.LEAGUE 公式サイトから自動で更新しています（最終更新 2026/12/31 00:06）",
   "games": [
-    {
-      "datetime": "2026-12-30T14:05:00+09:00",
-      "opponent": "シーホース三河",
-      "venue": "沖縄サントリーアリーナ",
-      "home": true,
-      "url": "https://www.bleague.jp/game_detail/?ScheduleKey=506729&tab=1",
-      "ticket": "",
-      "live": "https://basketball.mb.softbank.jp/lives/506729/"
-    },
     {
       "datetime": "2027-01-02T14:05:00+09:00",
       "opponent": "千葉ジェッツ",
@@ -46,6 +37,15 @@
       "url": "https://www.bleague.jp/game_detail/?ScheduleKey=506772&tab=1",
       "ticket": "https://ticket.bleague.jp/sales/lh/20270125",
       "live": "https://basketball.mb.softbank.jp/lives/506772/"
+    },
+    {
+      "datetime": "2027-01-27T19:05:00+09:00",
+      "opponent": "三遠ネオフェニックス",
+      "venue": "豊橋市総合体育館",
+      "home": false,
+      "url": "https://www.bleague.jp/game_detail/?ScheduleKey=506787&tab=1",
+      "ticket": "https://ticket.bleague.jp/sales/sn/20270127",
+      "live": "https://basketball.mb.softbank.jp/lives/506787/"
     }
   ]
 }

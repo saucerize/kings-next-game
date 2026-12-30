@@ -1,6 +1,6 @@
 {
  "team": "琉球ゴールデンキングス",
- "updated": "2026/12/27 23:32",
+ "updated": "2026/12/31 00:06",
  "games": [
   {
    "key": "506381",
@@ -3164,6 +3164,147 @@
      "pts": 0,
      "reb": 0,
      "ast": 0
+    }
+   ]
+  },
+  {
+   "key": "506729",
+   "datetime": "2026-12-30T14:05:00+09:00",
+   "opponent": "シーホース三河",
+   "home": true,
+   "kings": 84,
+   "opp": 81,
+   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=506729&tab=4",
+   "players": [
+    {
+     "number": 2,
+     "starter": false,
+     "name": "小針 幸也",
+     "position": "PG",
+     "min": "00:00",
+     "pts": 0,
+     "reb": 0,
+     "ast": 0
+    },
+    {
+     "number": 3,
+     "starter": true,
+     "name": "大浦 颯太",
+     "position": "PG",
+     "min": "30:12",
+     "pts": 14,
+     "reb": 4,
+     "ast": 8
+    },
+    {
+     "number": 7,
+     "starter": false,
+     "name": "コービー・マキューエン",
+     "position": "SG/SF",
+     "min": "32:09",
+     "pts": 19,
+     "reb": 8,
+     "ast": 4
+    },
+    {
+     "number": 8,
+     "starter": true,
+     "name": "佐土原 遼",
+     "position": "SF/PF",
+     "min": "26:35",
+     "pts": 8,
+     "reb": 4,
+     "ast": 0
+    },
+    {
+     "number": 11,
+     "starter": false,
+     "name": "キーファー・ラベナ",
+     "position": "PG/SG",
+     "min": "09:37",
+     "pts": 3,
+     "reb": 2,
+     "ast": 1
+    },
+    {
+     "number": 15,
+     "starter": false,
+     "name": "松脇 圭志",
+     "position": "SG",
+     "min": "15:25",
+     "pts": 0,
+     "reb": 4,
+     "ast": 1
+    },
+    {
+     "number": 17,
+     "starter": true,
+     "name": "デイビッド・ヌワバ",
+     "position": "SG/SF",
+     "min": "37:38",
+     "pts": 16,
+     "reb": 11,
+     "ast": 5
+    },
+    {
+     "number": 18,
+     "starter": false,
+     "name": "脇 真大",
+     "position": "SG",
+     "min": "10:33",
+     "pts": 2,
+     "reb": 1,
+     "ast": 1
+    },
+    {
+     "number": 32,
+     "starter": false,
+     "name": "山内 盛久",
+     "position": "PG",
+     "min": "00:00",
+     "pts": 0,
+     "reb": 0,
+     "ast": 0
+    },
+    {
+     "number": 34,
+     "starter": true,
+     "name": "小野寺 祥太",
+     "position": "PG/SG",
+     "min": "15:01",
+     "pts": 3,
+     "reb": 1,
+     "ast": 0
+    },
+    {
+     "number": 45,
+     "starter": true,
+     "name": "ジャック・クーリー",
+     "position": "C",
+     "min": "34:55",
+     "pts": 17,
+     "reb": 12,
+     "ast": 5
+    },
+    {
+     "number": 77,
+     "starter": false,
+     "name": "佐取 龍之介",
+     "position": "SG/SF",
+     "min": "00:00",
+     "pts": 0,
+     "reb": 0,
+     "ast": 0
+    },
+    {
+     "number": 99,
+     "starter": false,
+     "name": "川真田 紘也",
+     "position": "C",
+     "min": "12:55",
+     "pts": 2,
+     "reb": 1,
+     "ast": 1
     }
    ]
   }

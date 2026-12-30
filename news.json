@@ -1,6 +1,24 @@
 {
- "updated": "2026/12/29 18:31",
+ "updated": "2026/12/31 00:06",
  "news": [
+  {
+   "title": "【コメント】三河戦 試合後コメント[12/30(水)]",
+   "url": "https://goldenkings.jp/news/detail/id=26732",
+   "date": "2026-12-30",
+   "tags": [
+    "GAME"
+   ],
+   "image": "https://goldenkings.bl.kuroco-img.app/v=1798625778/files/user/261230_7_Comment.jpg"
+  },
+  {
+   "title": "【結果】オーバータイムの激闘を制し、2026年ラストゲームで勝利！[12/30(水)vsシーホース三河]",
+   "url": "https://goldenkings.jp/news/detail/id=26731",
+   "date": "2026-12-30",
+   "tags": [
+    "GAME"
+   ],
+   "image": "https://goldenkings.bl.kuroco-img.app/v=1798618814/files/user/261230_WEB_Home.jpg"
+  },
   {
    "title": "#7 コービー・マキューエン選手 契約のご報告",
    "url": "https://goldenkings.jp/news/detail/id=26724",
@@ -131,24 +149,6 @@
    "image": "https://goldenkings.bl.kuroco-img.app/v=1798038117/files/user/261223_%2317%E3%81%AC%E3%82%8F%E3%81%AF%E3%82%99%E9%81%B8%E6%89%8B%E3%82%B3%E3%83%A1%E3%83%B3%E3%83%88.jpg"
   },
   {
-   "title": "【結果】ゲームレポート [12/23(水) vs香港イースタン］",
-   "url": "https://goldenkings.jp/news/detail/id=26685",
-   "date": "2026-12-23",
-   "tags": [
-    "GAME"
-   ],
-   "image": "https://goldenkings.bl.kuroco-img.app/v=1798036209/files/user/261223_finalscore(WbOS).png"
-  },
-  {
-   "title": "「ARENA SHOP」及び「ARENA CAFE」年末年始休業期間のお知らせ",
-   "url": "https://goldenkings.jp/news/detail/id=26683",
-   "date": "2026-12-23",
-   "tags": [
-    "INFO"
-   ],
-   "image": "https://goldenkings.bl.kuroco-img.app/v=1798035052/files/user/261223_%E4%BC%91%E6%A5%AD%E6%9C%9F%E9%96%93%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B_1920%C3%971080.jpg"
-  },
-  {
    "title": "2026-27シーズン 1月ホームゲーム情報！",
    "url": "https://goldenkings.jp/news/detail/id=26681",
    "date": "2026-12-22",
@@ -170,6 +170,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "Qs4POq-ZgJg",
+   "title": "【2026年ラストゲーム】追いかける展開からオーバータイムへ！三河との激闘を制するのは…？【vsシーホース三河】",
+   "published": "2026-12-30T08:31:20+00:00",
+   "thumb": "https://i2.ytimg.com/vi/Qs4POq-ZgJg/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=Qs4POq-ZgJg"
+  },
   {
    "id": "9rieZTGy2fE",
    "title": "【毎年恒例！】個性豊かなキングス2027年の抱負をお届け！【いちゃりばキングス】",
@@ -246,13 +253,6 @@
    "published": "2026-12-04T11:00:30+00:00",
    "thumb": "https://i2.ytimg.com/vi/YJaS6niXyaE/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=YJaS6niXyaE"
-  },
-  {
-   "id": "nZlTvsGEyQ8",
-   "title": "【新メンバー加入!?】利き焼肉クイズで大盛り上がり！キングスグルメ部【いちゃりばキングス】",
-   "published": "2026-11-30T08:50:41+00:00",
-   "thumb": "https://i3.ytimg.com/vi/nZlTvsGEyQ8/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=nZlTvsGEyQ8"
   }
  ],
  "x": "https://x.com/RyukyuKings",
