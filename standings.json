@@ -1,6 +1,6 @@
 {
  "division": "西地区",
- "updated": "2026/12/31 00:06",
+ "updated": "2027/01/02 01:45",
  "source": "https://www.bleague.jp/standings/?tab=1",
  "rows": [
   {
@@ -115,12 +115,12 @@
    "rank": 10,
    "team": "信州ブレイブウォリアーズ",
    "short": "信州",
-   "w": 8,
+   "w": 9,
    "l": 20,
-   "pct": ".286",
-   "gb": "15.5",
-   "last5": "0-5",
-   "streak": "L6",
+   "pct": ".310",
+   "gb": "15",
+   "last5": "1-4",
+   "streak": "W1",
    "kings": false
   },
   {
@@ -128,11 +128,11 @@
    "team": "神戸ストークス",
    "short": "神戸",
    "w": 5,
-   "l": 22,
-   "pct": ".185",
-   "gb": "18",
+   "l": 23,
+   "pct": ".179",
+   "gb": "18.5",
    "last5": "0-5",
-   "streak": "L8",
+   "streak": "L9",
    "kings": false
   },
   {
