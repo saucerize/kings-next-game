@@ -219,11 +219,8 @@ UID:506742@kings-next-game
 DTSTAMP:20270102T050500Z
 DTSTART:20270102T050500Z
 DTEND:20270102T070500Z
-SUMMARY:🏀 キングス vs 千葉ジェッツ（HOME）
-LOCATION:沖縄サントリーアリーナ
-URL:https://www.bleague.jp/game_detail/?ScheduleKey=506742&tab=1
-DESCRIPTION:チケット: https://ticket.bleague.jp/sales/rg/20270102\nラ
- イブ配信: https://basketball.mb.softbank.jp/lives/506742/
+SUMMARY:🏀 キングス 92-81 千葉ジェッツ（勝）
+URL:https://www.bleague.jp/game_detail/?ScheduleKey=506742&tab=4
 END:VEVENT
 BEGIN:VEVENT
 UID:506755@kings-next-game
@@ -268,5 +265,17 @@ LOCATION:豊橋市総合体育館
 URL:https://www.bleague.jp/game_detail/?ScheduleKey=506787&tab=1
 DESCRIPTION:チケット: https://ticket.bleague.jp/sales/sn/20270127\nラ
  イブ配信: https://basketball.mb.softbank.jp/lives/506787/
+END:VEVENT
+BEGIN:VEVENT
+UID:506803@kings-next-game
+DTSTAMP:20270130T090500Z
+DTSTART:20270130T090500Z
+DTEND:20270130T110500Z
+SUMMARY:🏀 キングス vs 名古屋ダイヤモンドドルフィンズ
+ （HOME）
+LOCATION:沖縄サントリーアリーナ
+URL:https://www.bleague.jp/game_detail/?ScheduleKey=506803&tab=1
+DESCRIPTION:チケット: https://ticket.bleague.jp/sales/rg/20270130\nラ
+ イブ配信: https://basketball.mb.softbank.jp/lives/506803/
 END:VEVENT
 END:VCALENDAR

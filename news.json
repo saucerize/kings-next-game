@@ -1,6 +1,24 @@
 {
- "updated": "2027/01/01 17:15",
+ "updated": "2027/01/02 20:28",
  "news": [
+  {
+   "title": "【コメント】千葉J戦 試合後コメント[1/2(土)]",
+   "url": "https://goldenkings.jp/news/detail/id=26740",
+   "date": "2027-01-02",
+   "tags": [
+    "GAME"
+   ],
+   "image": "https://goldenkings.bl.kuroco-img.app/v=1798880675/files/user/270102_%2334%E3%82%B3%E3%83%A1%E3%83%B3%E3%83%88.jpg"
+  },
+  {
+   "title": "【結果】序盤からのリードを守り切り、ホームで2027年初勝利！[1/2(土)vs千葉ジェッツ]",
+   "url": "https://goldenkings.jp/news/detail/id=26739",
+   "date": "2027-01-02",
+   "tags": [
+    "GAME"
+   ],
+   "image": "https://goldenkings.bl.kuroco-img.app/v=1798876645/files/user/270102_WEB_Home.jpg"
+  },
   {
    "title": "#29 宮里俊佑選手 ユース育成特別枠での選手登録に関するご報告",
    "url": "https://goldenkings.jp/news/detail/id=26751",
@@ -22,6 +40,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "rAgcHN3qWZI",
+   "title": "【2027年初戦】序盤からリードを奪うも、終盤に詰め寄る千葉Jを振り切り新年初勝利を飾れるか...！【vs千葉ジェッツ】",
+   "published": "2027-01-02T08:23:39+00:00",
+   "thumb": "https://i3.ytimg.com/vi/rAgcHN3qWZI/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=rAgcHN3qWZI"
+  },
   {
    "id": "Qs4POq-ZgJg",
    "title": "【2026年ラストゲーム】追いかける展開からオーバータイムへ！三河との激闘を制するのは…？【vsシーホース三河】",
@@ -98,13 +123,6 @@
    "published": "2026-12-09T14:14:40+00:00",
    "thumb": "https://i2.ytimg.com/vi/YVoSXxytz3U/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=YVoSXxytz3U"
-  },
-  {
-   "id": "YJaS6niXyaE",
-   "title": "2027年「キングス福袋」 12/5(土)より販売開始！",
-   "published": "2026-12-04T11:00:30+00:00",
-   "thumb": "https://i2.ytimg.com/vi/YJaS6niXyaE/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=YJaS6niXyaE"
   }
  ],
  "x": "https://x.com/RyukyuKings",
